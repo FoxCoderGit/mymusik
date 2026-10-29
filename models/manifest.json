@@ -1,0 +1,18 @@
+{
+  "mood_happy-msd-musicnn-1.onnx": {
+    "sha256": "250db7b11d058af80c13cec62f3b2e3712cd241d9a07c5a2f42239fe4362d9ac",
+    "bytes": 82094
+  },
+  "mood_party-msd-musicnn-1.onnx": {
+    "sha256": "7c241f230d8ac259de3a4763bdd60673977ffc2459478e355858eaa3731b42d2",
+    "bytes": 82094
+  },
+  "mood_relaxed-msd-musicnn-1.onnx": {
+    "sha256": "0f80db5cbbb4913687875a03174d734f49acdcce02b7247aaeade8463d18e04a",
+    "bytes": 82098
+  },
+  "msd-musicnn-1.onnx": {
+    "sha256": "49668ffec47e52e94b96f45930bb46a28a1368d4bdfb5c05378fa834aca616e1",
+    "bytes": 3168334
+  }
+}
