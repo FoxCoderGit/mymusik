@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="mymusik banner" width="100%"></p>
 
+<p align="center">🌐 <a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
+
 <h1 align="center">MyMusik</h1>
 
 <p align="center"><strong>Android music player that recommends from your local library by sound, with on-device ONNX embeddings and mood scores.</strong></p>
